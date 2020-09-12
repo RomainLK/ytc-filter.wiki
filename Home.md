@@ -17,7 +17,7 @@ Once installed, ytcFilter will be available above Youtube livechat. This mean th
 The first time, you will see the changelog. The changelog will only be displayed to inform you when there is a new update. You may close it.
 
 A button "ytcFilter" is present at the top right corner. Pressing it will open ytcFilter. If no filter are set for a channel, the Filter configuration will be displayed. Filters have the following setting:
-* Type: Filter may be applied different properties and using different mechanism. See [filter page](Filters) for more information
+* Type: Filter may be applied different properties and using different mechanism. See [Filters page](Filters) for more information
 * Value: Some filter may require a value, like a text including some specific text.
 * Case senstive: If the filter's value is a word, you can set whether the filter should be sensitive to the case
 
