@@ -23,4 +23,8 @@ A button "ytcFilter" is present at the top right corner. Pressing it will open y
 
 Once all the settings are completed, you can press "add" to add your new filter to the list.
 
-When a new message in the chat appears, fitting with the criteria you set in your filter, it will be captured and displayed within ytcFilter.
+When a new message in the chat appears, fitting with the criteria you set in your filter, it will be captured and displayed within ytcFilter. This means your chat needs to autoscroll.
+
+# Is ytcFilter safe?
+
+ytcFilter is entirely run in your browser. This mean that it will not use any bandwidth, and it will not touch Youtube's server, ensuring that it stay perfectly safe to run without any potential ban.
