@@ -1,1 +1,0 @@
-A number of options is available to customise
