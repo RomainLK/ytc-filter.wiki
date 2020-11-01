@@ -25,6 +25,22 @@ Once all the settings are completed, you can press "add" to add your new filter 
 
 When a new message in the chat appears, fitting with the criteria you set in your filter, it will be captured and displayed within ytcFilter. This means your chat needs to autoscroll.
 
+# How use my filters automatically for other videos
+
+Filters and settings are applied for each individual videos. This allow finer customisation between videos which may need different filters. The profile feature allows you to save filters and settings and apply them to other videos, manually and automatically.
+
+Click on the gear icons at the top right to display options.
+
+In the profile section, click on the "+". 
+
+Add a name to the profile.
+
+Click "save". 
+
+On another video, you can select this newly created profile to apply it.
+
+If you wish to use a profile automatically on new videos for which you never used ytcFilter, you can use the buttons "Set as global default" or "Set as channel default" which are just below.
+
 # Is ytcFilter safe?
 
 ytcFilter is entirely run in your browser. This mean that it will not use any bandwidth, and it will not touch Youtube's server, ensuring that it stay perfectly safe to run without any potential ban.
