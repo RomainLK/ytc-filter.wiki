@@ -8,8 +8,14 @@ A number of options is available to customise ytcFilter. Options and filters can
 
 # Profile management
 
-Currently, only the default profile is supported. Default profile is automatically applied to any new Youtube chat that you have never seen. It will save both the filters and the options of the current chat.
+Filters and settings are saved on a per video basis. The profile feature is made to transfer filters and settings between videos.
 
 * Save: Save current filters and chat options.
 * Remove: Delete the profile.
-* Apply: Apply the settings from the profile to the current chat.
+* Apply: Apply the settings from the profile to the current video.
+
+Default:
+* Set as global default: The profile is applied automatically on every new video.
+* Set as channel default: The profile is applied automatically to the current channel. It will override the global default.
+
+Note that modifying a profile does not change the configuration of videos you have already seen and configured.
